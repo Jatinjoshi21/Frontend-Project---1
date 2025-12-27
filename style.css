@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width: 100%;
+
+}
+#main{
+    width:100%;
+    height:100vh;
+}
+#back{
+    width:100%;
+    height:100vh;
+}
+#back img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position: center;
+}
+#top{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh; 
+    pointer-events: none;  
+}
+#workingarea{
+    width:80%;
+    max-width:1920px;
+    height:100vh;
+    margin:0px auto;
+    position:relative;
+}
+#nav{
+    pointer-events: all;
+    padding:25px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+   
+}
+
+#navleft img{
+    
+    height:45px;
+}
+#navleft, #navright{
+    display:flex;
+    gap:40px;
+    align-items:center;
+
+}
+#navleft a, #navright a{
+    text-decoration:none;
+    text-transform:uppercase;
+    color:white;
+    font-size:12px;
+    font-weight:600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#hero{
+    position:absolute;
+    top:50%;
+    left:0;
+    transform:translate(0%,-50%);
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    
+}
+#heroleft{
+    width:50%;
+
+    
+}
+
+.elem{
+    position:relative;
+    height:5vw;
+    width:100%;
+    overflow:hidden;
+    
+}
+.elem h1{
+    line-height:0.9;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight:100;
+    font-size:6vw;
+    color:black;
+    text-transform:uppercase;
+    letter-spacing:0vw;
+    
+}
+#heroleft button{
+    pointer-events: all;
+    padding:0.8vw 2vw;
+    border:none;
+    cursor:pointer;
+    border-radius: 4px;
+    color:black;
+    background-color:rgba(89, 88, 88, 0.904);
+    font-size:1.4vw;
+    font-weight:600;
+    font-family:"Times";
+    margin-top:3vw;
+
+}
+#heroright{
+    display:flex;
+    flex-direction: column;
+    align-items:flex-end;
+     width:22%;
+    color:white;
+}
+
+#heroright #imgcont{
+    width:100%;
+    height:20vh;
+    margin-top:14px;
+    background-image: url("/images/IMG_7564.JPG");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position: center;
+}
+
+#heroright p{
+    font-size:11px;
+    font-weight:600;
+    font-family:"serif";
+    text-align:right;
+}
+#heroright p:nth-child(3){
+    margin-top:2vw;
+    margin-bottom:4vw;
+}
+.elem h1{
+    position:absolute;
+    top:100%;
+    left:0;
+}
+.elem h1:nth-child(1){
+    top:0;
+}
